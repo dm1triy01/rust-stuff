@@ -5,8 +5,7 @@
     "BufferAmount": 0,
     "MinAmountInInput": 0,
     "IsBlueprint": false,
-    "BufferTransferRemaining": 0,
-    "TargetItemName": "metal.refined"
+    "TargetItemName": "sulfur"
   },
   {
     "TargetCategory": null,
@@ -14,7 +13,14 @@
     "BufferAmount": 0,
     "MinAmountInInput": 0,
     "IsBlueprint": false,
-    "BufferTransferRemaining": 0,
-    "TargetItemName": "metal.fragments"
+    "TargetItemName": "gunpowder"
+  },
+  {
+    "TargetCategory": null,
+    "MaxAmountInOutput": 0,
+    "BufferAmount": 0,
+    "MinAmountInInput": 0,
+    "IsBlueprint": false,
+    "TargetItemName": "explosives"
   }
 ]
